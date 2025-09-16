@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenCycle - Home</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="scripts/main.js" defer></script>
+    <link rel="icon" href="img/iconlogo.png" type="image/png">
+</head>
+<body>
+    <div class="main-bg">
+        <header>
+            <div class="container header-flex">
+                <div class="logo">
+                    <!-- Replace with your SVG logo file -->
+                    <img src="img/ecobin-logo.png" alt="GreenCycle Logo" />
+                    <span class="logo-text">GreenCycle</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <!-- Slider Section Start -->
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <a href="blog/davao-ewaste-2025.html" class="slide-link">
+                            <div class="slide-content">
+                                <h2>Davao City Leads E-Waste Solutions</h2>
+                                <p>Discover how Davao City is pioneering e-waste collection and recycling programs for a cleaner, greener Mindanao.</p>
+                                <span class="slider-btn">Read More</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="slide">
+                        <a href="blog/mindanao-initiatives.html" class="slide-link">
+                            <div class="slide-content">
+                                <h2>Mindanao’s E-Waste Initiatives</h2>
+                                <p>Communities across Mindanao are joining forces to tackle electronic waste and promote sustainable practices.</p>
+                                <span class="slider-btn">Read More</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="slide">
+                        <a href="blog/philippines-ewaste-update.html" class="slide-link">
+                            <div class="slide-content">
+                                <h2>Philippines E-Waste 2025 Update</h2>
+                                <p>Latest national statistics and challenges in managing e-waste, with lessons learned from Davao City’s success.</p>
+                                <span class="slider-btn">Read More</span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="slide">
+                        <a href="blog/davao-ewaste-tips.html" class="slide-link">
+                            <div class="slide-content">
+                                <h2>E-Waste Tips for Davao Residents</h2>
+                                <p>Simple steps for Davaoeños to safely dispose of electronics and support local recycling efforts.</p>
+                                <span class="slider-btn">Read More</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+            <!-- Slider Section End -->
+            <div class="container hero-flex">
+                <section class="hero-text">
+                    <h1>Welcome<br>to GreenCycle</h1>
+                    <p class="subtitle">Proper e-waste disposal and recycling made easy</p>
+                </section>
+                <section class="hero-img">
+                    <!-- Replace with your SVG illustration file -->
+                    <img src="img/monitor-recycle.png" alt="Monitor with recycle symbol" />
+                </section>
+            </div>
+            <div class="container cards-flex">
+                <div class="card card-green">
+                    <a href="#" class="card-link" id="ewaste-popup-btn" style="text-decoration:none;display:flex;align-items:center;gap:18px;width:100%;">
+                        <div class="card-icon">
+                            <img src="img/bin-icon.png" alt="E-waste bin icon" />
+                        </div>
+                        <div>
+                            <h2>Learn About E-Waste</h2>
+                            <p>Understand the impact and proper disposal of electronic waste</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="card card-white">
+                    <h2>Find Collection Centers</h2>
+                    <div class="search-bar">
+                        <!-- Search Icon SVG -->
+                        <svg class="search-icon" viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="7" stroke="#bdbdbd" stroke-width="2" fill="none"/>
+                            <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="#bdbdbd" stroke-width="2" />
+                        </svg>
+                        <input type="text" id="search" placeholder="Search by city or barangay" />
+                    </div>
+                    <div class="map-img">
+                        <iframe
+                            id="map-iframe"
+                            src="https://www.google.com/maps?q=Davao City, Philippines&output=embed"
+                            width="100%"
+                            height="300"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <!-- New Features Section -->
+            <div class="container cards-flex" style="margin-top:32px;">
+                <!-- Eco Tips Card -->
+                <div class="card card-white featured-article">
+                    <h2 style="color:#219653;">Eco Tips</h2>
+                    <ul class="eco-tips-list">
+                        <li><span class="tip-leaf">&#127811;</span> Donate old electronics instead of throwing away.</li>
+                        <li><span class="tip-leaf">&#127811;</span> Remove batteries before recycling devices.</li>
+                        <li><span class="tip-leaf">&#127811;</span> Support local e-waste drives and events.</li>
+                    </ul>
+                </div>
+                <!-- Impact Counter Card -->
+                <div class="card card-green">
+                    <div>
+                        <h2>Our Impact</h2>
+                        <div class="impact-counter">
+                            <div>
+                                <span class="impact-number" id="devices-recycled">2,340</span>
+                                <span class="impact-label">Devices Recycled</span>
+                            </div>
+                            <div>
+                                <span class="impact-number" id="ewaste-diverted">1,200</span>
+                                <span class="impact-label">KG of E-waste Diverted</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container" style="margin-top:40px;">
+                <h2 style="text-align:center;color:#219653;font-size:2rem;margin-bottom:24px;">How GreenCycle Works</h2>
+                <div class="how-it-works-flex">
+                    <div class="how-step">
+                        <img src="https://greenenergycity.co.uk/wp-content/uploads/2023/09/Step-1-300x300.png" alt="Step 1" class="how-step-img">
+                        <h3>1. Collect</h3>
+                        <p>Gather your old or unused electronics at home or work.</p>
+                    </div>
+                    <div class="how-step">
+                        <img src="https://greenenergycity.co.uk/wp-content/uploads/2023/09/Step-2-300x300.png" alt="Step 2" class="how-step-img">
+                        <h3>2. Drop Off</h3>
+                        <p>Bring them to the nearest GreenCycle collection center.</p>
+                    </div>
+                    <div class="how-step">
+                        <img src="https://greenenergycity.co.uk/wp-content/uploads/2023/09/Step-3-300x300.png" alt="Step 3" class="how-step-img">
+                        <h3>3. Recycle</h3>
+                        <p>We ensure safe, eco-friendly recycling and disposal.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="social-icons">
+                <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                    <img src="https://i.pinimg.com/736x/05/0a/65/050a6577c4da2965f8bb78222c579df4.jpg" alt="Facebook" />
+                </a>
+                <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+                    <img src="https://www.citypng.com/public/uploads/preview/hd-vector-flat-linkedin-in-round-icon-png-701751695046390m4phkuuiqm.png?v=2025062000" alt="LinkedIn" />
+                </a>
+                <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                    <img src="https://img.freepik.com/premium-psd/instagram-logo_971166-164497.jpg?semt=ais_hybrid&w=740&q=80" alt="Instagram" />
+                </a>
+                <a href="https://messenger.com/" target="_blank" aria-label="Messenger">
+                    <img src="https://www.citypng.com/public/uploads/preview/hd-official-new-facebook-messenger-icon-logo-png-701751694787819hlhkutzsan.png?v=2025050718" alt="Messenger" />
+                </a>
+                <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJefYcPLihUBQy-HkjT-t7qlOhn6QeHY7oTA&s" alt="Twitter" />
+                </a>
+            </div>
+             <p>&copy; 2025 GreenCycle. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <!-- E-Waste Popup Modal -->
+    <div id="ewaste-popup" class="popup-modal">
+        <div class="popup-content ewaste-modal-content">
+            <span class="popup-close" id="ewaste-popup-close">&times;</span>
+            <div class="ewaste-modal-section">
+                <h2 style="display:flex;align-items:center;gap:10px;font-size:1.6rem;margin-bottom:0.5em;">
+                    <span style="font-size:1.5em;">🌍</span> Learn About E-Waste
+                </h2>
+                <div style="font-weight:600;margin-bottom:0.5em;">Understand the impact and proper disposal of electronic waste</div>
+                <div style="margin-bottom:1.2em;">Welcome to <b>GreenCycle</b>, a web-based platform dedicated to promoting awareness and education specifically on the proper handling, maintenance, and repair of computer system units.</div>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.2rem;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">📌</span> What is E-Waste?
+                </h3>
+                <div style="margin-bottom:1em;">
+                    Electronic waste, or <b>e-waste</b>, refers to discarded electronic devices such as computers, mobile phones, televisions, and other digital appliances. As technology rapidly evolves, outdated devices often end up in landfills, causing serious environmental and health problems.
+                </div>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.2rem;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">⚠️</span> The Impact of E-Waste
+                </h3>
+                <ul class="ewaste-list">
+                    <li><b>Environmental Pollution</b> – Toxic materials like lead, mercury, and cadmium seep into the soil and water.</li>
+                    <li><b>Health Hazards</b> – Improper disposal can expose communities to harmful chemicals, leading to respiratory, neurological, and skin-related illnesses.</li>
+                    <li><b>Resource Waste</b> – Valuable materials such as gold, silver, and copper are lost instead of being recycled.</li>
+                </ul>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.2rem;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">♻️</span> Proper Disposal of E-Waste
+                </h3>
+                <div>To reduce these risks, proper handling and disposal of <b>computer system units</b> are essential. GreenCycle promotes the following practices for computers and related devices:</div>
+                <ul class="ewaste-list">
+                    <li><b>Recycle Responsibly</b> – Bring old devices to certified e-waste collection centers.</li>
+                    <li><b>Repair Before Replacing</b> – Extend the life of your computer system units through proper maintenance and repair.</li>
+                    <li><b>Donate or Reuse</b> – Functional parts can be refurbished and reused for educational or community purposes.</li>
+                    <li><b>Avoid Illegal Dumping</b> – Never throw electronics with regular household waste.</li>
+                </ul>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.2em;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">💡</span> How GreenCycle Helps
+                </h3>
+                <div>GreenCycle provides:</div>
+                <ul class="ewaste-list">
+                    <li><b>Educational Resources</b> focused on the proper handling, maintenance, and repair of computer system units.</li>
+                    <li><b>Guides & Tutorials</b> for safe and effective maintenance and repair of computers and their components.</li>
+                    <li><b>Awareness Campaigns</b> about the environmental and health impact of improper disposal of computer system units.</li>
+                    <li><b>Community Engagement</b> through discussions and shared knowledge about computer system unit care and responsible disposal.</li>
+                </ul>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.1rem;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">🌱</span> Eco Tips
+                </h3>
+                <ul class="eco-tips-list">
+                    <li><span class="tip-leaf">&#127811;</span> Donate old electronics instead of throwing them away.</li>
+                    <li><span class="tip-leaf">&#127811;</span> Remove batteries before recycling devices.</li>
+                    <li><span class="tip-leaf">&#127811;</span> Support local e-waste drives and events.</li>
+                </ul>
+            </div>
+            <hr class="ewaste-divider">
+            <div class="ewaste-modal-section">
+                <h3 style="display:flex;align-items:center;gap:10px;font-size:1.2rem;margin-bottom:0.3em;">
+                    <span style="font-size:1.2em;">✅</span> Conclusion
+                </h3>
+                <div>By learning about e-waste and practicing <b>responsible repair and disposal</b>, we can protect the environment, save valuable resources, and create a more sustainable future. GreenCycle empowers individuals to make informed choices that reduce the harmful effects of electronic waste.</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
